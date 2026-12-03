@@ -1,4 +1,4 @@
-See https://github.com/aliakseis/luster-ko
+Please see a new version here: https://github.com/aliakseis/luster-ko
 =========
 
 EasyPaint
